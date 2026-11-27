@@ -1,0 +1,7 @@
+{
+  "language": "en",
+  "theme": "dark",
+  "autoUpdateCheck": true,
+  "runtimeExecutable": "lune.exe",
+  "studioPluginPath": "StudioPlugin/ClaudeExecutorPlugin.lua"
+}
